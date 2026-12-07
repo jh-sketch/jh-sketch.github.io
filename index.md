@@ -5,6 +5,8 @@
 
 Welcome to my Southern New Hampshire University Computer Science ePortfolio.
 
+## About Me
+
 I am completing my Bachelor of Science in Computer Science
 with a concentration in Software Development at Southern
 New Hampshire University.
@@ -23,7 +25,7 @@ computer science professional.
 ### Explore My Portfolio
 
 [About Me](#about-me) |
-[Projects](#featured-projects) |
+[Projects](#selected-projects) |
 [Code Review](#code-review)
 
 ## Code Review

@@ -98,5 +98,50 @@ All five automated tests passed.
 - [Algorithms and Data Structures Enhancement Narrative](narratives/algorithms-data-structures.html)
 
 
+### CS 465 – Travlr Getaways
+
+**Database Enhancement**
+
+For my CS 499 Capstone, I further enhanced the Travlr Getaways application by improving database integrity, security, validation, and reliability.
+
+These improvements demonstrate my ability to work with an existing database, perform database migrations, protect sensitive user information, and maintain compatibility with existing application functionality.
+
+**Technologies and Skills:**
+
+MongoDB, Mongoose, Node.js, JavaScript, database indexing, schema validation, database migration, password hashing, and automated testing.
+
+**Key Database Enhancements:**
+
+- Converted the existing trip code index into a unique index.
+- Improved schema validation and string normalization.
+- Implemented automatic record timestamps.
+- Increased PBKDF2 password hashing iterations from 1,000 to 220,000.
+- Implemented constant-time password comparison.
+- Added automatic password hash upgrades for existing users.
+- Protected sensitive user information during JSON serialization.
+- Improved database connection management and recovery.
+
+**Database Enhancement Results:**
+
+| Performance Metric | Result |
+| --- | --- |
+| Automated tests passed | 18/18 |
+| Existing trip records preserved | 6/6 |
+| Unique index migration | Successful |
+| Original PBKDF2 iterations | 1,000 |
+| Enhanced PBKDF2 iterations | 220,000 |
+| Database outage response | HTTP 503 |
+| Database recovery response | HTTP 200 |
+| Existing account compatibility | Maintained |
+
+**Project Artifacts:**
+
+- [Original Database Artifact](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/databases/original)
+- [Enhanced Database Artifact](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/databases/enhanced)
+- [Database Enhancement Narrative](narratives/databases.html)
+- [Technical Documentation](https://github.com/jh-sketch/jh-sketch.github.io/blob/main/artifacts/databases/enhanced/docs/DATABASE_ENHANCEMENTS.md)
+
+
+
 
 

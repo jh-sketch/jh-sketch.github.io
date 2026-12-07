@@ -51,6 +51,8 @@ For my CS 499 Capstone, I enhanced the application by implementing centralized A
 
 - [Original Travlr Getaways](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/software-engineering/original)
 - [Enhanced Travlr Getaways](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/software-engineering/enhanced)
+- [Software Engineering Enhancement Narrative](narratives/software-engineering.html)
+
 
 ### CS 370 – Pirate Intelligent Agent
 
@@ -63,11 +65,36 @@ For my CS 499 Capstone, I enhanced the project by implementing the A* pathfindin
 
 I also added automated tests to verify the algorithm's reliability, including tests for blocked starting positions, valid movements, unreachable destinations, and successful navigation from multiple starting locations.
 
+**Technologies and Skills:**
+
+Python, TensorFlow, Jupyter Notebook, reinforcement learning, heuristic search, priority queues, data structures, and automated testing.
+
+**Algorithm Comparison Results:**
+
+| Performance Metric | DQN | A* |
+| --- | --- | --- |
+| Successful starting positions | 50/50 | 50/50 |
+| Success rate | 100% | 100% |
+| Average moves | 15.96 | 15.64 |
+| Moves from top-left corner | 24 | 24 |
+
+**Automated Testing Results:**
+
+- Shortest path verified at 24 moves.
+- Blocked starting cell correctly rejected.
+- All 50 valid starting positions reach the treasure.
+- Every movement validated.
+- Unreachable treasure correctly handled.
+
+All five automated tests passed.
+
+
 **Project Artifacts:**
 
 - [Original Pirate Intelligent Agent](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/algorithms-data-structures/original)
 - [Enhanced Pirate Intelligent Agent](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/algorithms-data-structures/enhanced)
-- [Software Engineering Enhancement Narrative](narratives/software-engineering.html)
+- [Algorithms and Data Structures Enhancement Narrative](narratives/algorithms-data-structures.html)
+
 
 
 

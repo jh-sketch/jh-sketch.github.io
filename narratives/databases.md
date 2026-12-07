@@ -1,0 +1,42 @@
+
+
+
+
+# Enhancement Three: Databases
+
+**CS 465 – Travlr Getaways**
+
+## Artifact Description
+
+artifact I selected for my database enhancement is Travlr Getaways, a full-stack travel application originally developed in 2026 during my CS 465 Full Stack Development I course. The application allows customers to view travel packages and provides an administrative interface where authorized users can add and update trip information. The application uses MongoDB and Mongoose to store and manage travel packages and user account information.
+When I originally developed this application, my main focus was getting the different components of the application working together. After completing additional coursework and gaining more experience, I recognized several opportunities to improve database integrity, security, reliability, and data validation.
+
+## Justification for Inclusion and Artifact Improvements
+
+I selected Travlr Getaways for my ePortfolio because it demonstrates my ability to work with databases within a full-stack application. Although I also selected this artifact for my software design and engineering enhancement, this enhancement focuses specifically on how information is stored, validated, protected, and managed within the database.
+One of the improvements I made was converting the existing trip code index into a unique index to prevent duplicate trip records. Before converting the index, I used a MongoDB aggregation pipeline to determine whether any duplicate trip codes existed. I then performed a dry run before completing the migration. The migration was successful, and all six existing trip records were preserved.
+I also improved the trip schema by implementing string normalization, strengthening data validation, and adding automatic timestamps to track when records are created and modified. These improvements help maintain consistent and accurate information within the database.
+Another significant improvement involved the security of user account information. The original application used PBKDF2 password hashing with 1,000 iterations. I increased this to 220,000 iterations for new and upgraded passwords, implemented constant-time password comparison, and added automatic password hash upgrades when existing users successfully log in. This allowed me to improve password security while maintaining compatibility with existing user accounts. I also implemented email validation and normalization and prevented password hashes and salts from being included when user documents are serialized to JSON.
+Additionally, I improved database connection management by implementing connection timeouts, asynchronous connection handling, graceful shutdown, and connection-readiness checks. These enhancements allow the application to provide a controlled HTTP 503 response when the database is unavailable rather than exposing internal database error information.
+To verify these improvements, I developed an automated test suite using Node.js's built-in testing framework and an isolated MongoDB database. All 18 automated tests passed. I also performed integration testing to verify that the application could handle a database outage and successfully recover after the database connection was restored.
+
+## Course Outcomes Met and Not Met
+
+This enhancement primarily demonstrates course outcomes associated with professional communication, designing and evaluating computing solutions, implementing effective computing practices, and developing a security mindset.
+For Course Outcome Two, I created documentation explaining the database enhancements, migration process, testing procedures, and design limitations. This documentation allows other developers to understand the improvements and reproduce the testing process.
+For Course Outcome Three, I evaluated several design decisions and their associated trade-offs. For example, increasing the number of password hashing iterations improves security but also increases computational cost. I also decided to preserve the existing string data type for trip prices to maintain compatibility with other components of the application while improving validation.
+For Course Outcome Four, I demonstrated my ability to use MongoDB, Mongoose, database indexing, schema validation, database migration, and automated testing to improve an existing computing solution. Converting the existing index into a unique index while preserving existing records demonstrated my ability to modify an established database without unnecessarily recreating it.
+For Course Outcome Five, I improved the security of stored user information by implementing stronger password hashing, constant-time password comparison, email validation, and protection of sensitive information during JSON serialization. I also improved database connection configuration and reduced the amount of internal database information exposed through API error responses.
+Course Outcome One, which focuses on developing collaborative environments, was not a primary focus of this enhancement. However, creating documentation and automated tests can support future collaboration by making the application easier for other developers to understand, maintain, and evaluate.
+I believe these enhancements provide substantial evidence of my progress toward these outcomes, particularly Course Outcomes Four and Five. At this time, I do not anticipate any major changes to my overall outcome-coverage plan.
+
+## Reflection on the Enhancement Process
+Throughout the process of enhancing this artifact, I gained a better understanding of database management and the importance of maintaining data integrity, security, and reliability. Before completing this enhancement, much of my experience with MongoDB involved creating, retrieving, and updating records. This enhancement allowed me to explore additional database concepts and understand how database design decisions can affect the overall functionality of an application.
+One of the challenges I encountered was converting the existing trip code index into a unique index. I learned that declaring a unique constraint in the Mongoose schema does not necessarily modify an existing non-unique database index. Rather than deleting and recreating the collection, I learned how to examine existing records, prepare the index for conversion, perform a dry run, and verify that the migration was successful without losing any existing data.
+Another challenge involved improving password security without preventing existing users from accessing their accounts. Initially, increasing the number of password hashing iterations appeared to be a straightforward improvement. However, I realized that changing the hashing configuration without considering existing records could prevent users from successfully authenticating. Implementing backward compatibility and automatic password hash upgrades helped me understand the importance of considering existing users and data when making security-related changes.
+I also encountered difficulties establishing a connection to MongoDB on my MacBook. The database service was not running, and the original methods I attempted to start it were unsuccessful. After troubleshooting the configuration and compatibility issues, I was able to start MongoDB manually. Later, I encountered a storage issue that caused MongoDB to become unavailable. These experiences reinforced the importance of monitoring system resources and implementing appropriate database error handling.
+One of the most rewarding parts of this enhancement was developing and executing the automated database tests. All 18 tests passed, including tests for invalid data, duplicate records, password security, and automatic password migration. I also tested the application's behavior during a database outage and confirmed that it returned an HTTP 503 response. After restoring the database connection, the application successfully returned an HTTP 200 response and retrieved the six existing trip records.
+Overall, this enhancement helped me understand that working with databases involves much more than simply storing and retrieving information. Developers must also consider how to protect sensitive information, maintain accurate records, handle unexpected failures, and implement improvements without disrupting existing functionality. I believe the knowledge and experience I gained throughout this enhancement will be valuable as I transition into a career in software development
+
+
+

@@ -33,6 +33,26 @@ In 2024, I earned my Associate of Science in Information Technology and continue
 
 Throughout my academic journey, I have earned Honor Roll recognition 24 times and President's List recognition twice while balancing my education with my professional responsibilities. I am particularly proud of these achievements because they reflect my dedication to continuous learning, effective time management, academic excellence, and commitment to achieving long-term professional goals.
 
+
+
+<div style="display: flex; justify-content: center; 
+            gap: 30px; flex-wrap: wrap; margin: 25px 0;">
+
+  <div style="text-align: center;">
+    <img src="assets/images/honorroll.jpg"
+         alt="SNHU Honor Roll" width="150">
+    <p><strong>24 Recognitions</strong></p>
+  </div>
+
+  <div style="text-align: center;">
+    <img src="assets/images/presidentlist.jpg"
+         alt="SNHU President's List" width="150">
+    <p><strong>2 Recognitions</strong></p>
+  </div>
+
+</div>
+
+
 Throughout the Computer Science program, I have developed skills in software engineering, full-stack development, data structures and algorithms, database management, artificial intelligence, software testing, and secure software development. Completing this program and developing my professional ePortfolio have given me the opportunity to reflect on how much I have grown academically, professionally, and technically. I have also strengthened my ability to communicate technical concepts, collaborate on software projects, and present solutions to both technical and nontechnical audiences. The artifacts included in this ePortfolio were selected to demonstrate growth across multiple areas of computer science, including software engineering, algorithms and data structures, database management, security, and software enhancement. Together, these artifacts showcase my ability to analyze problems, design and implement software solutions, improve existing systems, and apply industry best practices throughout the software development lifecycle.
 
 One of my greatest strengths is my ability to combine my previous technical experience with the knowledge and skills I have acquired throughout the Computer Science program. My automotive background has taught me the importance of identifying the root cause of a problem rather than simply addressing its symptoms. I have been able to apply this same approach to software development when debugging applications, evaluating system performance, and developing solutions to technical problems.
@@ -71,7 +91,40 @@ My understanding of algorithms continued to develop in CS 370: Current and Emerg
 
 Throughout the Computer Science program, I developed applications using a variety of programming languages, development environments, and technologies. Two projects that I am particularly proud of are the Android mobile application I developed in CS 360: Mobile Architecture and Programming and the three-dimensional graphics project I completed in CS 330: Computational Graphics and Visualization.
 
-In CS 360: Mobile Architecture and Programming, I developed an Android inventory management application using Android Studio. The application included user login functionality, an inventory management interface, and an SQLite database for storing and retrieving information. I implemented a RecyclerView to dynamically display inventory records and developed functionality that allowed users to manage their inventory. Developing this application strengthened my understanding of mobile application development, user interface design, database integration, and software testing. One of the most rewarding aspects of this project was successfully deploying and running an application that I developed on an Android device. This experience demonstrated how I could transform an initial concept into a functional mobile application.
+In CS 360: Mobile Architecture and Programming, I developed an Android inventory management application using Android Studio. The application included user login functionality, an inventory management interface, and an SQLite database for storing and retrieving information. I implemented a RecyclerView to dynamically display inventory records and developed functionality that allowed users to manage their inventory. Developing this application strengthened my understanding of mobile application development, user interface design, database integration, and software testing. One of the most rewarding aspects of this project was successfully deploying and running an application that I developed on an Android device. This experience demonstrated how I could transform an initial concept into a functional mobile application. The application also included an optional SMS notification feature designed to alert users when inventory quantities reached zero, which strengthened my understanding of Android permissions, user preferences, and notification functionality.
+
+<div style="display: flex; justify-content: center;
+            flex-wrap: wrap; gap: 15px; margin: 25px 0;">
+
+  <div style="text-align: center; width: 140px;">
+    <img src="assets/images/android-login.png"
+         alt="Inventory Manager Login"
+         style="width: 100%; border-radius: 10px;">
+    <p><strong>User Login</strong></p>
+  </div>
+
+  <div style="text-align: center; width: 140px;">
+    <img src="assets/images/android-inventory.png"
+         alt="Inventory Dashboard"
+         style="width: 100%; border-radius: 10px;">
+    <p><strong>Inventory Dashboard</strong></p>
+  </div>
+
+  <div style="text-align: center; width: 140px;">
+    <img src="assets/images/android-add-item.png"
+         alt="Add Inventory Item"
+         style="width: 100%; border-radius: 10px;">
+    <p><strong>Add Inventory Item</strong></p>
+  </div>
+
+  <div style="text-align: center; width: 140px;">
+    <img src="assets/images/android-sms-alerts.png"
+         alt="SMS Alert Settings"
+         style="width: 100%; border-radius: 10px;">
+    <p><strong>SMS Notifications</strong></p>
+  </div>
+
+</div>
 
 Another project that I particularly enjoyed was developing a three-dimensional scene using C++ and OpenGL in CS 330. This course allowed me to explore a different area of computer science by combining programming, mathematics, and creativity. I gained experience working with three-dimensional objects, textures, lighting, transformations, and camera controls. This project helped me better understand the relationship between mathematical concepts and their practical applications in software development. It also contributed to my interest in computer graphics, simulation, and video game development.
 

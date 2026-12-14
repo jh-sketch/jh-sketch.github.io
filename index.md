@@ -241,6 +241,7 @@ For my CS 499 Capstone, I enhanced the application by implementing centralized A
 - [Original Travlr Getaways](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/software-engineering/original)
 - [Enhanced Travlr Getaways](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/software-engineering/enhanced)
 - [Software Engineering Enhancement Narrative](narratives/software-engineering.html)
+- [Download Narrative (Word)](narratives/3-2%20Milestone%20Two-%20Enhancement%20One-%20Software%20Design%20and%20Engineering.docx)
 
 ### CS 370 – Pirate Intelligent Agent
 
@@ -280,6 +281,7 @@ All five automated tests passed.
 - [Original Pirate Intelligent Agent](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/algorithms-data-structures/original)
 - [Enhanced Pirate Intelligent Agent](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/algorithms-data-structures/enhanced)
 - [Algorithms and Data Structures Enhancement Narrative](narratives/algorithms-data-structures.html)
+- [Download Narrative (Word)](narratives/4-2%20Milestone%20Three-%20Enhancement%20Two-%20Algorithms%20and%20Data%20Structure%20narrative.docx)
 
 ### CS 465 – Travlr Getaways
 
@@ -323,6 +325,7 @@ MongoDB, Mongoose, Node.js, JavaScript, database indexing, schema validation, da
 - [Enhanced Database Artifact](https://github.com/jh-sketch/jh-sketch.github.io/tree/main/artifacts/databases/enhanced)
 - [Database Enhancement Narrative](narratives/databases.html)
 - [Technical Documentation](https://github.com/jh-sketch/jh-sketch.github.io/blob/main/artifacts/databases/enhanced/docs/DATABASE_ENHANCEMENTS.md)
+- [Download Narrative (Word)](narratives/5-2%20Milestone%20Four-%20Enhancement%20Three-%20Databases.docx)
 
 
 

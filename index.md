@@ -1,4 +1,4 @@
-# Computer Science ePortfolio
+# Joe De Lima  Computer Science ePortfolio
 
 Welcome to my Southern New Hampshire University Computer Science ePortfolio.
 

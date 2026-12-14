@@ -27,7 +27,7 @@ computer science professional.
 
 ## Professional Self-Assessment
 
-My journey toward earning a Bachelor of Science in Computer Science with a concentration in Software Development at Southern New Hampshire University began in 2022. Before pursuing my degree, I attended Eastern Florida State College, where I studied automotive mechanics, electronics, and diagnostic procedures and earned a certification in automotive technology. My interest in information technology developed while working as a technician for Firedog at Circuit City. I later spent approximately 17 years working in the automotive industry, where I developed strong troubleshooting, analytical, and problem-solving skills. Throughout my automotive career, I witnessed vehicles become increasingly dependent on computers and software, which further contributed to my interest in information technology and computer science.
+My journey toward earning a Bachelor of Science in Computer Science with a concentration in Software Development at Southern New Hampshire University began in 2022. Before pursuing my degree, I attended Eastern Florida State College, where I studied automotive mechanics, electronics, and diagnostic procedures and earned a certification in automotive technology. My interest in information technology developed while working as a technician for Firedog at Circuit City. I later spent approximately 19 years working in the automotive industry, where I developed strong troubleshooting, analytical, and problem-solving skills. Throughout my automotive career, I witnessed vehicles become increasingly dependent on computers and software, which further contributed to my interest in information technology and computer science.
 
 In 2024, I earned my Associate of Science in Information Technology and continued my education toward a bachelor's degree in computer science. I also pursued additional professional development by earning my Google IT Support Professional Certificate and completing technical training through IBM, which allowed me to expand my technical knowledge beyond my university coursework.
 
@@ -54,6 +54,12 @@ Throughout my academic journey, I have earned Honor Roll recognition 24 times an
 
 
 Throughout the Computer Science program, I have developed skills in software engineering, full-stack development, data structures and algorithms, database management, artificial intelligence, software testing, and secure software development. Completing this program and developing my professional ePortfolio have given me the opportunity to reflect on how much I have grown academically, professionally, and technically. I have also strengthened my ability to communicate technical concepts, collaborate on software projects, and present solutions to both technical and nontechnical audiences. The artifacts included in this ePortfolio were selected to demonstrate growth across multiple areas of computer science, including software engineering, algorithms and data structures, database management, security, and software enhancement. Together, these artifacts showcase my ability to analyze problems, design and implement software solutions, improve existing systems, and apply industry best practices throughout the software development lifecycle.
+
+<div style="text-align: center; margin: 25px 0;">
+  <img src="assets/images/accomplishments-infographic.png"
+       alt="Career and Academic Achievements"
+       style="width: 100%; max-width: 650px; border-radius: 10px;">
+</div>
 
 One of my greatest strengths is my ability to combine my previous technical experience with the knowledge and skills I have acquired throughout the Computer Science program. My automotive background has taught me the importance of identifying the root cause of a problem rather than simply addressing its symptoms. I have been able to apply this same approach to software development when debugging applications, evaluating system performance, and developing solutions to technical problems.
 
@@ -126,11 +132,49 @@ In CS 360: Mobile Architecture and Programming, I developed an Android inventory
 
 </div>
 
-Another project that I particularly enjoyed was developing a three-dimensional scene using C++ and OpenGL in CS 330. This course allowed me to explore a different area of computer science by combining programming, mathematics, and creativity. I gained experience working with three-dimensional objects, textures, lighting, transformations, and camera controls. This project helped me better understand the relationship between mathematical concepts and their practical applications in software development. It also contributed to my interest in computer graphics, simulation, and video game development.
+Another project that I particularly enjoyed was developing a three-dimensional scene using C++ and OpenGL in CS 330. This course allowed me to explore a different area of computer science by combining programming, mathematics, and creativity. I gained experience working with three-dimensional objects, textures, lighting, transformations, and camera controls. This project helped me better understand the relationship between mathematical concepts and their practical applications in software development. It also contributed to my interest in computer graphics, simulation, and video game development. For my final project, I created an interactive three-dimensional room containing furniture, windows, decorative objects, textured surfaces, and various everyday items. I incorporated lighting and camera navigation to allow users to explore the environment from different perspectives.
+
+<div style="text-align: center; margin: 25px 0;">
+  <h4>CS 330 – Computational Graphics and Visualization</h4>
+
+  <a href="assets/images/cs330-scene-3.png">
+    <img src="assets/images/cs330-scene-3.png"
+         alt="3D scene overview"
+         style="width: 85%; max-width: 500px; border-radius: 8px;">
+  </a>
+
+  <div style="margin-top: 10px;">
+    <a href="assets/images/cs330-scene-1.png">
+      <img src="assets/images/cs330-scene-1.png"
+           alt="Front perspective"
+           style="width: 40%; max-width: 245px; border-radius: 8px;">
+    </a>
+    <a href="assets/images/cs330-scene-2.png">
+      <img src="assets/images/cs330-scene-2.png"
+           alt="Side perspective"
+           style="width: 40%; max-width: 245px; border-radius: 8px;">
+    </a>
+  </div>
+
+  <p><em>Interactive 3D environment developed using C++ and OpenGL.</em></p>
+  <p><small>Click any image to enlarge.</small></p>
+  <a href="https://github.com/jh-sketch/CS330">View Project on GitHub</a>
+</div>
 
 In CS 320: Software Testing, Automation, and Quality Assurance, I gained experience developing automated unit tests using JUnit. This course strengthened my understanding of the importance of verifying software functionality, identifying defects, and ensuring that applications meet their requirements. I learned that developing functional software is only one part of the development process and that thorough testing is essential to delivering reliable and maintainable software solutions.
 
-In CS 340: Client/Server Development, I gained experience working with MongoDB and Python by developing an interactive dashboard that allowed users to retrieve, filter, and visualize information from a database containing approximately 10,000 animal shelter records. This project strengthened my understanding of database management, client/server architecture, and the importance of presenting data in a meaningful and accessible manner.
+In CS 340: Client/Server Development, I gained experience working with MongoDB and Python by developing an interactive dashboard that allowed users to retrieve, filter, and visualize information from a database containing approximately 10,000 animal shelter records. This project strengthened my understanding of database management, client/server architecture, and the importance of presenting data in a meaningful and accessible manner. The dashboard incorporated interactive rescue-type filters, a dynamic data table, breed distribution charts, and geolocation mapping to help users identify animals suitable for specific rescue operations.
+
+<div style="text-align: center; margin: 25px 0;">
+  <h4>CS 340 – Animal Shelter Dashboard</h4>
+  <a href="assets/images/cs340-dashboard.png">
+    <img src="assets/images/cs340-dashboard.png"
+         alt="Interactive animal shelter dashboard with database filtering, breed visualization, and geolocation mapping"
+         style="width: 100%; border-radius: 8px;">
+  </a>
+  <p><em>Interactive dashboard developed using Python, Dash, and MongoDB to support animal rescue operations and organizational decision-making.</em></p>
+  <p><small>Click the image to enlarge.</small></p>
+</div>
 
 These projects have helped me develop a broader understanding of software engineering and have demonstrated my ability to learn and adapt to different technologies. They have also reinforced my appreciation for developing software that is not only functional but also reliable, efficient, and responsive to the needs of its users.
 
@@ -283,5 +327,5 @@ MongoDB, Mongoose, Node.js, JavaScript, database indexing, schema validation, da
 
 
 
-
+[Back to portfolio navigation](#explore-my-portfolio)
 

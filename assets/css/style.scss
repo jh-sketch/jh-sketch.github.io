@@ -24,3 +24,18 @@ html {
 h1, h2, h3, h4 {
     scroll-margin-top: 20px;
 }
+/* Modern link colors */
+a {
+    color: #64b5f6;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #90caf9;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #64b5f6;
+}

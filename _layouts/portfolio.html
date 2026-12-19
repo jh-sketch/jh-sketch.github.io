@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jeff Goteh | Computer Science ePortfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+
+<body class="portfolio-page">
+
+    <header class="portfolio-header">
+        <div class="header-inner">
+
+            <h1>Jeff Goteh</h1>
+
+            <p class="header-subtitle">
+                Computer Science & Software Development
+            </p>
+
+            <p class="header-description">
+                Southern New Hampshire University |
+                Professional ePortfolio
+            </p>
+
+            <nav class="portfolio-nav" id="explore-my-portfolio">
+                <a href="#about-me">About Me</a>
+                <a href="#professional-self-assessment">Self-Assessment</a>
+                <a href="#code-review">Code Review</a>
+                <a href="#selected-projects">Projects</a>
+                <a href="https://github.com/jh-sketch">GitHub</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <div class="portfolio-container">
+
+        <main class="portfolio-content">
+            {{ content }}
+        </main>
+
+        <aside class="portfolio-sidebar">
+
+            <div class="sidebar-card">
+                <h3>Education</h3>
+
+                <strong>B.S. Computer Science</strong>
+                <p>Software Development</p>
+
+                <div class="gpa">3.91</div>
+                <p>Cumulative GPA</p>
+
+                <hr>
+
+                <strong>A.S. Information Technology</strong>
+                <p>2024</p>
+
+                <hr>
+
+                <strong>Automotive Technology</strong>
+                <p>Eastern Florida State College</p>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Honors & Awards</h3>
+
+                <div class="sidebar-awards">
+                    <img src="{{ '/assets/images/honorroll.jpg' | relative_url }}"
+                         alt="SNHU Honor Roll">
+                    <strong>24 Recognitions</strong>
+
+                    <img src="{{ '/assets/images/presidentlist.jpg' | relative_url }}"
+                         alt="SNHU President's List">
+                    <strong>2 Recognitions</strong>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Professional Credentials</h3>
+                <ul>
+                    <li>Google IT Support</li>
+                    <li>IBM Technical Training</li>
+                    <li>ASE Certifications</li>
+                    <li>Automotive Technology</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Technical Skills</h3>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>C++</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Angular</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>MongoDB</span>
+                    <span>SQLite</span>
+                    <span>OpenGL</span>
+                    <span>TensorFlow</span>
+                    <span>Git</span>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Connect</h3>
+                <a href="https://github.com/jh-sketch">
+                    View My GitHub Profile
+                </a>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer class="portfolio-footer">
+        Jeff Goteh | Computer Science ePortfolio
+    </footer>
+
+</body>
+</html>

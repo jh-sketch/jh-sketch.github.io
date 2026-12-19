@@ -39,3 +39,224 @@ a:hover {
 a:visited {
     color: #64b5f6;
 }
+
+/* ===== Custom Portfolio Layout ===== */
+
+body.portfolio-page {
+    margin: 0;
+    padding: 0;
+    background: #111827;
+    color: #dbe2ea;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Arial, sans-serif;
+    line-height: 1.75;
+}
+
+/* Header */
+
+.portfolio-header {
+    background: linear-gradient(120deg, #0f2035, #193d60);
+    border-bottom: 1px solid #334b64;
+    padding: 45px 24px 20px;
+}
+
+.header-inner {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.portfolio-header h1 {
+    font-family: inherit;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 12px;
+    line-height: 1.2;
+}
+
+.header-subtitle {
+    font-size: 21px;
+    color: #90caf9;
+    margin: 0;
+}
+
+.header-description {
+    font-size: 14px;
+    color: #b1c4d8;
+    margin-top: 8px;
+}
+
+/* Navigation */
+
+.portfolio-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 1px solid #45617a;
+    margin-top: 26px;
+    padding-top: 18px;
+}
+
+.portfolio-nav a {
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* Two-column layout */
+
+.portfolio-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 24px;
+}
+
+/* Main content */
+
+.portfolio-content {
+    min-width: 0;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 32px;
+    overflow-wrap: break-word;
+}
+
+.portfolio-content h1,
+.portfolio-content h2,
+.portfolio-content h3,
+.portfolio-content h4 {
+    font-family: inherit;
+    color: #f1f5f9;
+}
+
+.portfolio-content h2 {
+    border-bottom: 1px solid #334155;
+    padding-bottom: 12px;
+    margin-top: 32px;
+}
+
+.portfolio-content img,
+.portfolio-content iframe {
+    max-width: 100%;
+}
+
+/* Sidebar */
+
+.portfolio-sidebar {
+    min-width: 0;
+}
+
+.sidebar-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.sidebar-card h3 {
+    font-family: inherit;
+    font-size: 18px;
+    color: #90caf9;
+    margin-bottom: 16px;
+}
+
+.sidebar-card p {
+    color: #aebed0;
+    font-size: 13px;
+    margin: 4px 0 10px;
+}
+
+.sidebar-card hr {
+    border: 0;
+    border-top: 1px solid #334155;
+    margin: 18px 0;
+}
+
+.gpa {
+    color: #90caf9;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Academic badges */
+
+.sidebar-awards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.sidebar-awards img {
+    width: 125px;
+    height: auto;
+}
+
+.sidebar-awards strong {
+    margin-bottom: 12px;
+}
+
+/* Skills */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill-tags span {
+    background: #172c45;
+    color: #93c5fd;
+    border: 1px solid #334e6c;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* Footer */
+
+.portfolio-footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 25px;
+    border-top: 1px solid #334155;
+    font-size: 13px;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 850px) {
+    .portfolio-container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        gap: 20px;
+    }
+
+    .portfolio-content {
+        padding: 20px;
+    }
+
+    .portfolio-nav {
+        gap: 15px;
+    }
+
+    .portfolio-header {
+        padding: 30px 20px 20px;
+    }
+
+    .portfolio-sidebar {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+    }
+
+    .sidebar-card {
+        margin-bottom: 0;
+    }
+}

@@ -21,12 +21,7 @@ This portfolio showcases my technical projects, the
 enhancements I implemented, and my growth as a
 computer science professional.
 
-### Explore My Portfolio
 
-[About Me](#about-me) |
-[Professional Self-Assessment](#professional-self-assessment) |
-[Code Review](#code-review) |
-[Projects](#selected-projects) 
 
 ## Professional Self-Assessment
 

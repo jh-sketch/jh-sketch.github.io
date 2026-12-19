@@ -1,7 +1,7 @@
 ---
 layout: portfolio
 ---
-# Computer Science ePortfolio
+# Welcome!
 
 Welcome to my Southern New Hampshire University Computer Science ePortfolio.
 

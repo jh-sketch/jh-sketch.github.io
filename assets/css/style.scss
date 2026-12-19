@@ -260,3 +260,23 @@ body.portfolio-page {
         margin-bottom: 0;
     }
 }
+/* Professional certification badges */
+
+.sidebar-credentials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.sidebar-credentials img {
+    width: 110px;
+    max-width: 100%;
+    height: auto;
+}
+
+.sidebar-credentials strong {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
